@@ -1,0 +1,22 @@
+.hero-section {
+  height: 100vh;
+
+  background-image:
+    linear-gradient(
+      rgba(0,0,0,0.6),
+      rgba(0,0,0,0.6)
+    ),
+    url('/public/cover-img2.jpg');
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.skills-section {
+  background-color: #333;
+}
+
+.progress {
+  height: 20px;
+}
